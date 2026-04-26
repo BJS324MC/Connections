@@ -1,0 +1,34 @@
+body{
+    display: flex;
+    flex-flow: column;
+    justify-content: center;
+    align-items: center;
+}
+#form{
+    width:70%;
+    display: flex;
+    justify-content: center;
+    background-color: bisque;
+    padding: 5pt;
+    flex-wrap: wrap;
+}
+h1{
+    display: flex;
+    justify-content: center;
+    flex: 0 100%;
+}
+.prompt{
+    display: flex;
+    flex-flow: column;
+    color: black;
+    background-color: aquamarine;
+    justify-content: center;
+    margin:2%;
+    flex:0 44%;
+}
+.word > input{
+    flex: 0 44%;
+}
+button{
+    flex: 0 50%;
+}

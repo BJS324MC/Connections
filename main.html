@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset='utf-8'>
+    <meta http-equiv='X-UA-Compatible' content='IE=edge'>
+    <title>Connections</title>
+    <meta name='viewport' content='width=device-width, initial-scale=1'>
+    <link rel='stylesheet' type='text/css' media='screen' href='index.css'>
+    <link rel="icon" type="image/x-icon" href="/favicon.ico">
+    <script src="https://www.gstatic.com/firebasejs/12.12.0/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/12.12.0/firebase-database-compat.js"></script>
+</head>
+<body>
+    <div id="form">
+        <h1>Connections Maker</h1>
+        <div class="prompt">
+            <label for="theme">Theme 1:</label> <input type="text" class="theme" placeholder="Enter the first theme here">
+            <label for="words">Words:</label> <span class="word"><input type="text"><input type="text"><input type="text"><input type="text"></span>
+        </div>
+        <div class="prompt">
+            <label for="theme">Theme 2:</label> <input type="text" class="theme" placeholder="Enter the second theme here">
+            <label for="words">Words:</label> <span class="word"><input type="text"><input type="text"><input type="text"><input type="text"></span>
+        </div>
+        <div class="prompt">
+            <label for="theme">Theme 3:</label> <input type="text" class="theme" placeholder="Enter the third theme here">
+            <label for="words">Words:</label> <span class="word"><input type="text"><input type="text"><input type="text"><input type="text"></span>
+        </div>
+        <div class="prompt">
+            <label for="theme">Theme 4:</label> <input type="text" class="theme" placeholder="Enter the fourth theme here">
+            <label for="words">Words:</label> <span class="word"><input type="text"><input type="text"><input type="text"><input type="text"></span>
+        </div>
+        <button id="submit">Submit</button>
+        <button id="back">Back To Game</button>
+    </div>
+    <p id="code"></p>
+    <script src='index.js'></script>
+</body>
+</html>
